@@ -5,47 +5,66 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ben Bullinger</title>
   <meta name="description" content="Ben Bullinger is a master's student in computer science at ETH Zurich. Interests: optimization theory and statistical guarantees for machine learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ben Bullinger">
+  <meta property="og:description" content="Ben Bullinger is a master's student in computer science at ETH Zurich. Interests: optimization theory and statistical guarantees for machine learning.">
+  <meta property="og:url" content="https://benbullinger.github.io/">
+  <meta property="og:image" content="https://benbullinger.github.io/assets/portrait.jpg">
+  <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://benbullinger.github.io/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
-<header>
+<div class="page">
+
+<aside class="sidebar">
+  <img class="portrait" src="assets/portrait.jpg" alt="Ben Bullinger" width="640" height="640">
   <a class="name" href="#top">Ben Bullinger</a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#news">News</a>
-    <a href="#experience">Experience</a>
-    <a href="#teaching">Teaching</a>
-    <!-- <a href="assets/cv.pdf">CV</a> -->
-  </nav>
-</header>
+  <p class="role">MSc student at ETH Zurich</p>
+  <p class="email">ben.bullinger [at] inf.ethz.ch</p>
+  <div class="links" aria-label="Profiles">
+    <!-- TODO: replace with Google Scholar URL -->
+    <a href="scholar.html" aria-label="Google Scholar" title="Google Scholar">
+      <svg viewBox="120 0 1620 1720" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <g transform="translate(0, 1630) scale(1, -1)">
+          <path d="M1624.144 1414.115v124.49l90.354 70.538h-977.782l-590.432-513.25h391.57c-0.71-9.714-1.002-18.498-1.002-28.46 0-95.29 33.002-174.11 99.072-237.078 66.070-63.072 147.434-94.39 243.778-94.39 22.506 0 44.574 1.682 66.004 4.682-13.29-29.718-19.998-57.248-19.998-82.936 0-45.144 20.568-93.396 61.564-144.648-179.354-12.208-311.136-44.492-395.14-96.746-48.142-29.71-86.858-67.218-116.070-112.142-29.214-45.254-43.784-93.784-43.784-146.11 0-44.106 9.428-83.822 28.43-119.142s43.784-64.322 74.57-86.784c30.712-22.71 66.144-41.604 106.144-57 39.928-15.286 79.572-26.142 119.136-32.286 39.438-6.136 78.65-9.136 117.512-9.136 61.572 0 123.216 7.928 185.358 23.712 61.996 15.93 120.138 39.504 174.496 70.824 54.214 31.108 98.356 73.538 132.214 126.712 33.784 53.394 50.718 113.394 50.718 179.822 0 50.358-10.284 96.176-30.858 137.786-20.428 41.472-45.43 75.616-75.212 102.144-29.718 26.572-59.428 50.996-89.212 72.996-29.718 22.148-54.858 44.574-75.286 67.716-20.502 23.070-30.786 45.962-30.786 68.498 0 22.498 7.928 44.214 23.844 65.214 15.792 21.072 35.080 41.362 57.644 60.826 22.572 19.426 45.144 40.996 67.642 64.608 22.498 23.53 41.786 54.068 57.644 91.466 15.93 37.39 23.786 79.748 23.786 126.888 0 61.498-11.644 111.82-34.502 152.29-2.714 4.674-5.566 8.244-8.572 13.816l260.148 213.358v-78.256c-33.8-4.25-30.282-24.438-30.282-48.618v-588.192c0-27.238 22.286-49.526 49.526-49.526h18.234c27.238 0 49.526 22.286 49.526 49.526v588.192c0 24.122 3.554 44.288-29.996 48.596zM1133.356 397.071c5.216-3.43 16.932-12.712 35.284-27.604 18.512-14.826 31.072-26.038 37.786-33.894 6.576-7.606 16.362-19.040 29.148-34.502 12.858-15.426 21.57-28.818 26.142-39.928 4.572-11.322 9.216-24.964 13.926-40.894 4.506-15.748 6.788-31.89 6.788-48.282 0-77.934-30.004-135.68-89.856-173.070-60-37.398-131.504-56.108-214.572-56.108-41.998 0-83.214 4.996-123.714 14.606-40.426 9.676-79.14 24.394-116.070 43.894-36.93 19.464-66.64 46.644-89.146 81.356-22.572 34.926-33.858 75.038-33.858 119.998 0 47.178 12.786 88.182 38.502 122.998 25.57 34.86 59.144 61.22 100.718 79.156 41.428 18.038 83.426 30.822 125.996 38.392 42.57 7.782 85.928 11.68 130.004 11.68 20.428 0 36.278-1.148 47.564-3.182 2.078-1.002 13.86-9.464 35.358-25.432 21.504-15.828 34.86-25.578 40.002-29.184zM1118.004 856.855c-33.858-40.5-81.072-60.746-141.502-60.746-54.214 0-101.932 21.782-142.928 65.426-41.142 43.534-70.502 92.928-88.43 148.254-18 55.354-26.998 109.642-26.998 162.962 0 62.602 16.436 115.894 49.284 159.89 32.856 44.112 79.996 66.216 141.43 66.216 54.286 0 102.282-23.032 143.712-69.288 41.574-46.102 71.358-97.888 89.22-155.282 17.928-57.322 26.85-112.136 26.85-164.498 0-61.47-16.926-112.502-50.636-152.934z"/>
+        </g>
+      </svg>
+    </a>
+    <a href="https://github.com/BenBullinger" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+      </svg>
+    </a>
+    <a href="https://www.linkedin.com/in/benbullinger" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+      </svg>
+    </a>
+    <a href="https://x.com/BenBullinger" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3l13.31 17.403Z"/>
+      </svg>
+    </a>
+  </div>
+</aside>
 
 <main>
 
 <section id="about">
   <h2>About</h2>
-  <div class="about">
-    <div>
-      <p>I am a master's student in computer science at ETH Zurich.</p>
-      <p>My research interests are optimization theory and statistical guarantees for machine learning.</p>
-      <p class="links">
-        <a href="mailto:ben.bullinger@inf.ethz.ch">Email</a>
-        <a href="https://github.com/BenBullinger">GitHub</a>
-        <a href="https://www.linkedin.com/in/benbullinger">LinkedIn</a>
-      </p>
-    </div>
-    <img class="portrait" src="assets/portrait.jpg" alt="Ben Bullinger" width="520" height="650">
-  </div>
+  <p>I am a master's student in computer science at ETH Zurich.</p>
+  <p>My research interests are optimization theory and statistical guarantees for machine learning.</p>
 </section>
 
 <section id="news">
   <h2>News</h2>
   <dl class="dated">
     <dt>Nov 2026</dt>
-    <dd>My team won the <a href="https://www.cosmos.esa.int/web/esa-datalabs-euclid-hackathon-2026/home">ESA Datalabs Euclid Hackathon 2026</a> at the European Space Astronomy Centre in Madrid.</dd>
+    <dd>Our team won the <a href="https://www.cosmos.esa.int/web/esa-datalabs-euclid-hackathon-2026/home" target="_blank" rel="noopener noreferrer">ESA Datalabs Euclid Hackathon 2026</a>.</dd>
     <dt>Jul 2026</dt>
-    <dd>I presented a poster on my bachelor's thesis at <a href="https://www.eeml.eu/previous-editions/eeml2026">EEML 2026</a> in Montenegro.</dd>
+    <dd>I presented a poster on my bachelor's thesis at <a href="https://www.eeml.eu/previous-editions/eeml2026" target="_blank" rel="noopener noreferrer">EEML 2026</a>.</dd>
   </dl>
 </section>
 
@@ -54,30 +73,31 @@
   <dl class="dated">
     <dt>Mar – Sep 2026</dt>
     <dd>
-      <span class="place"><b>IBM Research – Zurich</b>, Rüschlikon</span>
+      <span class="place"><a href="https://research.ibm.com/labs/zurich" target="_blank" rel="noopener noreferrer"><b>IBM Research – Zurich</b></a>, Rüschlikon</span>
       <span>Research on sequence models.</span>
-      <span class="meta">Supervised by Abbas Rahimi. Advised by Aleksandar Terzić and Francesco Carzaniga. ETH supervisor: Thomas Hofmann.</span>
+      <span class="meta">Advised by Aleksandar Terzić and Francesco Carzaniga. Supervised by <a href="https://research.ibm.com/people/abbas-rahimi" target="_blank" rel="noopener noreferrer">Abbas Rahimi</a>. ETH supervisor: <a href="https://da.inf.ethz.ch/people/ThomasHofmann/" target="_blank" rel="noopener noreferrer">Thomas Hofmann</a>.</span>
     </dd>
     <dt>Jul – Dec 2025</dt>
     <dd>
-      <span class="place"><b>European Space Agency</b>, European Space Operations Centre, Darmstadt</span>
+      <span class="place"><a href="https://www.esa.int/About_Us/ESOC" target="_blank" rel="noopener noreferrer"><b>European Space Agency (ESOC)</b></a>, Darmstadt</span>
       <span>AI research internship on time and frequency metrology for spacecraft health monitoring.</span>
       <span class="meta">Supervised by Federico Antonello.</span>
     </dd>
     <dt>Feb – Aug 2024</dt>
     <dd>
-      <span class="place"><b>Optimization and Decision Intelligence Group</b>, ETH Zurich</span>
+      <span class="place"><a href="https://odi.inf.ethz.ch/" target="_blank" rel="noopener noreferrer"><b>Optimization and Decision Intelligence Group</b></a>, ETH Zurich</span>
       <span>Bachelor's thesis on continuous-time analysis of Polyak's heavy ball method.</span>
-      <span class="meta">Advised by Zebang Shen and Xiang Li. Supervisor: Niao He.</span>
+      <span class="meta">Advised by Zebang Shen and Xiang Li. Supervised by <a href="https://odi.inf.ethz.ch/people/niao-he/" target="_blank" rel="noopener noreferrer">Niao He</a>.</span>
     </dd>
   </dl>
 </section>
 
 <section id="teaching">
   <h2>Teaching</h2>
+  <p class="intro">Teaching assistant at ETH Zurich:</p>
   <dl class="dated">
     <dt>2025 – 2026</dt>
-    <dd>Data Science and Machine Learning (Spring 2025, Spring 2026, Fall 2026)</dd>
+    <dd>Data Science and Machine Learning (Spring 2025, Spring &amp; Fall 2026)</dd>
     <dt>Spring 2024</dt>
     <dd>Information Theory</dd>
     <dt>Fall 2023</dt>
@@ -85,9 +105,11 @@
   </dl>
 </section>
 
+<footer>© 2026 Ben Bullinger</footer>
+
 </main>
 
-<footer>© 2026 Ben Bullinger</footer>
+</div>
 
 </body>
 </html>
